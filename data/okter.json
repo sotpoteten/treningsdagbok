@@ -249862,5 +249862,191 @@
     "minutter": 16
    }
   ]
+ },
+ {
+  "id": "a1e66db6-b6f1-f111-b19f-002248dcd425",
+  "dato": "2026-11-30",
+  "rekkefolge": 0,
+  "navn": "Skate uten staver",
+  "beskrivelse": null,
+  "kommentar": "Rolig skate i Bergebo uten staver. Fine forhold.",
+  "kommentarer_andre": [],
+  "varighet_min": 89,
+  "hoyeste_sone": "I1",
+  "hoyeste_sone_registrert": "I1",
+  "sone_min": {
+   "I1": 89
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 3,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 5,
+    "aktivitet": "Ski skøyting",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 89
+    },
+    "distanse_km": null,
+    "minutter": 89
+   }
+  ]
+ },
+ {
+  "id": "55dc9dbf-b6f1-f111-b19f-002248dcd425",
+  "dato": "2026-11-30",
+  "rekkefolge": 1,
+  "navn": "Spinn",
+  "beskrivelse": null,
+  "kommentar": "Rolig spinn på Zwift.",
+  "kommentarer_andre": [],
+  "varighet_min": 91,
+  "hoyeste_sone": "I1",
+  "hoyeste_sone_registrert": "I1",
+  "sone_min": {
+   "I1": 91
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 3,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 7,
+    "aktivitet": "Sykling",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 91
+    },
+    "distanse_km": null,
+    "minutter": 91
+   }
+  ]
+ },
+ {
+  "id": "972a42f6-b6f1-f111-b19f-002248dcd425",
+  "dato": "2026-12-01",
+  "rekkefolge": 0,
+  "navn": "6 x 5 min ellipse",
+  "beskrivelse": "30 min terskel",
+  "kommentar": "Kontrollert hardøkt på ellipsen. Fint trøkk og bra gjennomføring. Makspuls 174.",
+  "kommentarer_andre": [],
+  "varighet_min": 66,
+  "hoyeste_sone": "I3",
+  "hoyeste_sone_registrert": "I3",
+  "sone_min": {
+   "I1": 27,
+   "I2": 9,
+   "I3": 30
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 6,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 21
+    },
+    "distanse_km": null,
+    "minutter": 21
+   },
+   {
+    "posisjon": 1,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I2": 9,
+     "I3": 30
+    },
+    "distanse_km": null,
+    "minutter": 39
+   },
+   {
+    "posisjon": 2,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 6
+    },
+    "distanse_km": null,
+    "minutter": 6
+   }
+  ]
+ },
+ {
+  "id": "17e17d48-b7f1-f111-b19f-002248dcd425",
+  "dato": "2026-12-01",
+  "rekkefolge": 1,
+  "navn": "10 x 3 min spinn",
+  "beskrivelse": "30 min terskel",
+  "kommentar": "Hardøkt på Zwift. 10 x 3 min med 45 sek pauser. 260 watt. Føltes greit. Puls siste drag: 164/176.",
+  "kommentarer_andre": [],
+  "varighet_min": 68,
+  "hoyeste_sone": "I3",
+  "hoyeste_sone_registrert": "I3",
+  "sone_min": {
+   "I1": 30,
+   "I2": 8,
+   "I3": 30
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 6,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 7,
+    "aktivitet": "Sykling",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 20
+    },
+    "distanse_km": null,
+    "minutter": 20
+   },
+   {
+    "posisjon": 1,
+    "aktivitet_id": 7,
+    "aktivitet": "Sykling",
+    "kategori": "bevegelse",
+    "soner": {
+     "I2": 8,
+     "I3": 30
+    },
+    "distanse_km": null,
+    "minutter": 38
+   },
+   {
+    "posisjon": 2,
+    "aktivitet_id": 7,
+    "aktivitet": "Sykling",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 10
+    },
+    "distanse_km": null,
+    "minutter": 10
+   }
+  ]
  }
 ]

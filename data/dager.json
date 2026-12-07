@@ -12716,5 +12716,25 @@
     "pavirkning_prestasjon": "Stor"
    }
   ]
+ },
+ {
+  "dato": "2026-11-30",
+  "syk": false,
+  "skadet": true,
+  "reise": false,
+  "hoyde": false,
+  "fridag": false,
+  "konkurranse": false,
+  "notat": null,
+  "sykdom": null,
+  "skade": [
+   {
+    "type": "Akutt",
+    "kroppsdel": "Høyre skulder",
+    "kommentar": "Siste dag med fatle får bli siste skadedag i dagboka.",
+    "pavirkning_deltagelse": "Ingen deltagelse",
+    "pavirkning_prestasjon": "Stor"
+   }
+  ]
  }
 ]

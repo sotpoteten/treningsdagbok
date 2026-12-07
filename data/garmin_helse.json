@@ -17058,5 +17058,54 @@
   "hrv_natt": 80,
   "sovn_min": 514,
   "sovnscore": 78
+ },
+ {
+  "dato": "2026-11-30",
+  "hvilepuls": 49,
+  "hrv_natt": 81,
+  "sovn_min": 508,
+  "sovnscore": 95
+ },
+ {
+  "dato": "2026-12-01",
+  "hvilepuls": 50,
+  "hrv_natt": 78,
+  "sovn_min": 505,
+  "sovnscore": 77
+ },
+ {
+  "dato": "2026-12-02",
+  "hvilepuls": 50,
+  "hrv_natt": 69,
+  "sovn_min": 433,
+  "sovnscore": 77
+ },
+ {
+  "dato": "2026-12-03",
+  "hvilepuls": 50,
+  "hrv_natt": 82,
+  "sovn_min": 487,
+  "sovnscore": 89
+ },
+ {
+  "dato": "2026-12-04",
+  "hvilepuls": 52,
+  "hrv_natt": 85,
+  "sovn_min": 551,
+  "sovnscore": 86
+ },
+ {
+  "dato": "2026-12-05",
+  "hvilepuls": 50,
+  "hrv_natt": 81,
+  "sovn_min": 555,
+  "sovnscore": 84
+ },
+ {
+  "dato": "2026-12-06",
+  "hvilepuls": 49,
+  "hrv_natt": 80,
+  "sovn_min": 549,
+  "sovnscore": 83
  }
 ]
