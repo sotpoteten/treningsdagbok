@@ -117736,7 +117736,7 @@
   "belastning": 39,
   "har_spor": false,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "521375a1-07f2-f111-b19f-002248dcd425"
  },
  {
   "garmin_id": 217455121,
@@ -117755,7 +117755,7 @@
   "belastning": null,
   "har_spor": false,
   "har_kurver": true,
-  "okt_id": null,
+  "okt_id": "cd68d4ac-07f2-f111-b19f-002248dcd425",
   "kilde": "zwift"
  },
  {
@@ -117775,7 +117775,7 @@
   "belastning": 146,
   "har_spor": false,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "48648af6-07f2-f111-b19f-002248dcd425"
  },
  {
   "garmin_id": 217934538,
@@ -117794,7 +117794,7 @@
   "belastning": null,
   "har_spor": false,
   "har_kurver": true,
-  "okt_id": null,
+  "okt_id": "31b4760e-08f2-f111-b19f-002248dcd425",
   "kilde": "zwift"
  },
  {
@@ -117814,7 +117814,7 @@
   "belastning": 54,
   "har_spor": true,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "f61dbc38-08f2-f111-b19f-002248dcd425"
  },
  {
   "garmin_id": 25292006378,
@@ -117833,7 +117833,7 @@
   "belastning": 28,
   "har_spor": false,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "91f1716a-08f2-f111-b19f-002248dcd425"
  },
  {
   "garmin_id": 25298067070,
@@ -117852,7 +117852,7 @@
   "belastning": 24,
   "har_spor": true,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "cbfa3b95-08f2-f111-b19f-002248dcd425"
  },
  {
   "garmin_id": 25302426342,
@@ -117871,7 +117871,7 @@
   "belastning": 50,
   "har_spor": true,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "9a1682da-08f2-f111-b19f-002248dcd425"
  },
  {
   "garmin_id": 218955267,
@@ -117890,7 +117890,180 @@
   "belastning": null,
   "har_spor": false,
   "har_kurver": true,
+  "okt_id": "e1d69939-09f2-f111-b19f-002248dcd425",
+  "kilde": "zwift"
+ },
+ {
+  "garmin_id": 25317013257,
+  "navn": "Trappemaskin",
+  "start_lokal": "2026-12-07T07:19:48",
+  "type": "stair_climbing",
+  "varighet_min": 70.0,
+  "distanse_km": 0.0,
+  "snittpuls": 123,
+  "makspuls": 137,
+  "snittwatt": null,
+  "hoydemeter": null,
+  "kadens": 27,
+  "aerob_te": 1.8,
+  "anaerob_te": 0.0,
+  "belastning": 25,
+  "har_spor": false,
+  "har_kurver": true,
+  "okt_id": "f6e145c4-fdf2-f111-b19f-002248dcd425"
+ },
+ {
+  "garmin_id": 25322296412,
+  "navn": "Falun Langrenn, klassisk",
+  "start_lokal": "2026-12-07T16:21:22",
+  "type": "cross_country_skiing_ws",
+  "varighet_min": 119.1,
+  "distanse_km": 28.17,
+  "snittpuls": 129,
+  "makspuls": 152,
+  "snittwatt": null,
+  "hoydemeter": 604,
+  "kadens": null,
+  "aerob_te": 2.3,
+  "anaerob_te": 0.0,
+  "belastning": 46,
+  "har_spor": true,
+  "har_kurver": true,
+  "okt_id": "f98e1eeb-fdf2-f111-b19f-002248dcd425"
+ },
+ {
+  "garmin_id": 219854803,
+  "navn": "Zwift - 10 x 3 min",
+  "start_lokal": "2026-12-08T10:01:00",
+  "type": "virtual_ride",
+  "varighet_min": 69.3,
+  "distanse_km": 40.65,
+  "snittpuls": 145,
+  "makspuls": 172,
+  "snittwatt": 204,
+  "hoydemeter": 464,
+  "kadens": 83,
+  "aerob_te": 0.0,
+  "anaerob_te": null,
+  "belastning": null,
+  "har_spor": false,
+  "har_kurver": true,
+  "okt_id": "e4e42642-fef2-f111-b19f-002248dcd425",
+  "kilde": "zwift"
+ },
+ {
+  "garmin_id": 25333790179,
+  "navn": "Elliptisk maskin",
+  "start_lokal": "2026-12-08T17:27:43",
+  "type": "elliptical",
+  "varighet_min": 63.0,
+  "distanse_km": 0.0,
+  "snittpuls": 150,
+  "makspuls": 171,
+  "snittwatt": null,
+  "hoydemeter": null,
+  "kadens": 52,
+  "aerob_te": 3.2,
+  "anaerob_te": 0.6,
+  "belastning": 111,
+  "har_spor": false,
+  "har_kurver": true,
+  "okt_id": null
+ },
+ {
+  "garmin_id": 25340699836,
+  "navn": "Multisport",
+  "start_lokal": "2026-12-09T10:19:58",
+  "type": "multi_sport",
+  "varighet_min": 88.2,
+  "distanse_km": 4.72,
+  "snittpuls": null,
+  "makspuls": 144,
+  "snittwatt": null,
+  "hoydemeter": 0,
+  "kadens": null,
+  "aerob_te": 1.8,
+  "anaerob_te": 0.0,
+  "belastning": 25,
+  "har_spor": false,
+  "har_kurver": true,
+  "okt_id": null
+ },
+ {
+  "garmin_id": 25344388396,
+  "navn": "Falun Langrenn, klassisk",
+  "start_lokal": "2026-12-09T16:46:10",
+  "type": "cross_country_skiing_ws",
+  "varighet_min": 89.9,
+  "distanse_km": 20.76,
+  "snittpuls": 132,
+  "makspuls": 152,
+  "snittwatt": null,
+  "hoydemeter": 511,
+  "kadens": null,
+  "aerob_te": 2.3,
+  "anaerob_te": 0.0,
+  "belastning": 46,
+  "har_spor": true,
+  "har_kurver": true,
+  "okt_id": null
+ },
+ {
+  "garmin_id": 25350755119,
+  "navn": "Elliptisk maskin",
+  "start_lokal": "2026-12-10T09:35:03",
+  "type": "elliptical",
+  "varighet_min": 86.0,
+  "distanse_km": 0.0,
+  "snittpuls": 148,
+  "makspuls": 173,
+  "snittwatt": null,
+  "hoydemeter": null,
+  "kadens": 52,
+  "aerob_te": 3.3,
+  "anaerob_te": 0.7,
+  "belastning": 135,
+  "har_spor": false,
+  "har_kurver": true,
+  "okt_id": null
+ },
+ {
+  "garmin_id": 220944565,
+  "navn": "Zwift - Libby Hill After Party in Richmond",
+  "start_lokal": "2026-12-10T17:35:49",
+  "type": "virtual_ride",
+  "varighet_min": 60.9,
+  "distanse_km": 35.17,
+  "snittpuls": 136,
+  "makspuls": 153,
+  "snittwatt": 168,
+  "hoydemeter": 192,
+  "kadens": 81,
+  "aerob_te": 0.0,
+  "anaerob_te": null,
+  "belastning": null,
+  "har_spor": false,
+  "har_kurver": true,
   "okt_id": null,
   "kilde": "zwift"
+ },
+ {
+  "garmin_id": 25361337860,
+  "navn": "Falun Langrenn, klassisk",
+  "start_lokal": "2026-12-11T09:45:18",
+  "type": "cross_country_skiing_ws",
+  "varighet_min": 143.9,
+  "distanse_km": 29.72,
+  "snittpuls": 130,
+  "makspuls": 152,
+  "snittwatt": null,
+  "hoydemeter": 714,
+  "kadens": null,
+  "aerob_te": 2.4,
+  "anaerob_te": 0.0,
+  "belastning": 56,
+  "har_spor": true,
+  "har_kurver": true,
+  "okt_id": null
  }
 ]

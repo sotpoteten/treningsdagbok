@@ -17107,5 +17107,33 @@
   "hrv_natt": 80,
   "sovn_min": 549,
   "sovnscore": 83
+ },
+ {
+  "dato": "2026-12-07",
+  "hvilepuls": 48,
+  "hrv_natt": 87,
+  "sovn_min": 443,
+  "sovnscore": 83
+ },
+ {
+  "dato": "2026-12-08",
+  "hvilepuls": 50,
+  "hrv_natt": 89,
+  "sovn_min": 536,
+  "sovnscore": 91
+ },
+ {
+  "dato": "2026-12-09",
+  "hvilepuls": 48,
+  "hrv_natt": 91,
+  "sovn_min": 548,
+  "sovnscore": 67
+ },
+ {
+  "dato": "2026-12-10",
+  "hvilepuls": 52,
+  "hrv_natt": 78,
+  "sovn_min": 478,
+  "sovnscore": 85
  }
 ]
