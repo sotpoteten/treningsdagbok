@@ -17135,5 +17135,26 @@
   "hrv_natt": 78,
   "sovn_min": 478,
   "sovnscore": 85
+ },
+ {
+  "dato": "2026-12-11",
+  "hvilepuls": 51,
+  "hrv_natt": 81,
+  "sovn_min": 526,
+  "sovnscore": 76
+ },
+ {
+  "dato": "2026-12-12",
+  "hvilepuls": 51,
+  "hrv_natt": 81,
+  "sovn_min": 535,
+  "sovnscore": 79
+ },
+ {
+  "dato": "2026-12-13",
+  "hvilepuls": 51,
+  "hrv_natt": 85,
+  "sovn_min": 481,
+  "sovnscore": 89
  }
 ]

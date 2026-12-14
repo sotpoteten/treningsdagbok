@@ -117968,7 +117968,7 @@
   "belastning": 111,
   "har_spor": false,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "d1a5f2ce-16f7-f111-b19f-002248dcd425"
  },
  {
   "garmin_id": 25340699836,
@@ -117987,7 +117987,7 @@
   "belastning": 25,
   "har_spor": false,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "14a74afb-16f7-f111-b19f-002248dcd425"
  },
  {
   "garmin_id": 25344388396,
@@ -118006,7 +118006,7 @@
   "belastning": 46,
   "har_spor": true,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "ca7ce413-17f7-f111-b19f-002248dcd425"
  },
  {
   "garmin_id": 25350755119,
@@ -118025,7 +118025,7 @@
   "belastning": 135,
   "har_spor": false,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "c5bc0557-17f7-f111-b19f-002248dcd425"
  },
  {
   "garmin_id": 220944565,
@@ -118044,7 +118044,7 @@
   "belastning": null,
   "har_spor": false,
   "har_kurver": true,
-  "okt_id": null,
+  "okt_id": "2264f46e-17f7-f111-b19f-002248dcd425",
   "kilde": "zwift"
  },
  {
@@ -118064,6 +118064,84 @@
   "belastning": 56,
   "har_spor": true,
   "har_kurver": true,
-  "okt_id": null
+  "okt_id": "baeb419f-17f7-f111-b19f-002248dcd425"
+ },
+ {
+  "garmin_id": 221389439,
+  "navn": "Zwift - Innsbruck KOM After Party in Innsbruck",
+  "start_lokal": "2026-12-11T17:30:46",
+  "type": "virtual_ride",
+  "varighet_min": 90.9,
+  "distanse_km": 43.57,
+  "snittpuls": 0,
+  "makspuls": null,
+  "snittwatt": 168,
+  "hoydemeter": 660,
+  "kadens": 79,
+  "aerob_te": 0.0,
+  "anaerob_te": null,
+  "belastning": null,
+  "har_spor": false,
+  "har_kurver": true,
+  "okt_id": "26309dc8-17f7-f111-b19f-002248dcd425",
+  "kilde": "zwift"
+ },
+ {
+  "garmin_id": 25371384230,
+  "navn": "Multisport",
+  "start_lokal": "2026-12-12T10:23:39",
+  "type": "multi_sport",
+  "varighet_min": 120.2,
+  "distanse_km": 4.34,
+  "snittpuls": null,
+  "makspuls": 137,
+  "snittwatt": null,
+  "hoydemeter": 0,
+  "kadens": null,
+  "aerob_te": 1.6,
+  "anaerob_te": 0.0,
+  "belastning": 23,
+  "har_spor": false,
+  "har_kurver": true,
+  "okt_id": "42fe99ee-17f7-f111-b19f-002248dcd425"
+ },
+ {
+  "garmin_id": 25375340635,
+  "navn": "Falun Langrenn, klassisk",
+  "start_lokal": "2026-12-12T17:22:52",
+  "type": "cross_country_skiing_ws",
+  "varighet_min": 60.6,
+  "distanse_km": 13.23,
+  "snittpuls": 135,
+  "makspuls": 154,
+  "snittwatt": null,
+  "hoydemeter": 326,
+  "kadens": null,
+  "aerob_te": 2.3,
+  "anaerob_te": 0.0,
+  "belastning": 46,
+  "har_spor": true,
+  "har_kurver": true,
+  "okt_id": "4d74da2a-18f7-f111-b19f-002248dcd425"
+ },
+ {
+  "garmin_id": 222025355,
+  "navn": "Zwift - 6 x 10",
+  "start_lokal": "2026-12-13T09:36:08",
+  "type": "virtual_ride",
+  "varighet_min": 102.5,
+  "distanse_km": 57.1,
+  "snittpuls": 148,
+  "makspuls": 172,
+  "snittwatt": 217,
+  "hoydemeter": 746,
+  "kadens": 83,
+  "aerob_te": 0.0,
+  "anaerob_te": null,
+  "belastning": null,
+  "har_spor": false,
+  "har_kurver": true,
+  "okt_id": "66f53fad-18f7-f111-b19f-002248dcd425",
+  "kilde": "zwift"
  }
 ]

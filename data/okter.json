@@ -250562,5 +250562,440 @@
     "minutter": 10
    }
   ]
+ },
+ {
+  "id": "d1a5f2ce-16f7-f111-b19f-002248dcd425",
+  "dato": "2026-12-08",
+  "rekkefolge": 1,
+  "navn": "6 x 5 min ellipse",
+  "beskrivelse": "30 min terskel",
+  "kommentar": "Hardøkt på ellipsen. Samme som forrige uke men pausene ned til 1 min. Fin gjennomføring. Puls: 161/171.",
+  "kommentarer_andre": [],
+  "varighet_min": 63,
+  "hoyeste_sone": "I3",
+  "hoyeste_sone_registrert": "I3",
+  "sone_min": {
+   "I1": 27,
+   "I2": 6,
+   "I3": 30
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 6,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 21
+    },
+    "distanse_km": null,
+    "minutter": 21
+   },
+   {
+    "posisjon": 1,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I2": 6,
+     "I3": 30
+    },
+    "distanse_km": null,
+    "minutter": 36
+   },
+   {
+    "posisjon": 2,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 6
+    },
+    "distanse_km": null,
+    "minutter": 6
+   }
+  ]
+ },
+ {
+  "id": "14a74afb-16f7-f111-b19f-002248dcd425",
+  "dato": "2026-12-09",
+  "rekkefolge": 0,
+  "navn": "Motbakke gang + styrke",
+  "beskrivelse": null,
+  "kommentar": "Rolig formiddag på Actic. Gåing på mølla på 20% før litt styrke. Samme styrke som forrige uke.",
+  "kommentarer_andre": [],
+  "varighet_min": 88,
+  "hoyeste_sone": "I1",
+  "hoyeste_sone_registrert": "I1",
+  "sone_min": {
+   "I1": 64
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 24,
+  "opplevd_belastning": 3,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 64
+    },
+    "distanse_km": null,
+    "minutter": 64
+   },
+   {
+    "posisjon": 1,
+    "aktivitet_id": 12,
+    "aktivitet": "Generell styrke",
+    "kategori": "styrke",
+    "soner": {},
+    "distanse_km": null,
+    "minutter": 24
+   }
+  ]
+ },
+ {
+  "id": "ca7ce413-17f7-f111-b19f-002248dcd425",
+  "dato": "2026-12-09",
+  "rekkefolge": 1,
+  "navn": "Ski",
+  "beskrivelse": null,
+  "kommentar": "Skate på Lugnet. Ganske isete delvis i dag også, men kom meg gjennom.",
+  "kommentarer_andre": [],
+  "varighet_min": 90,
+  "hoyeste_sone": "I1",
+  "hoyeste_sone_registrert": "I1",
+  "sone_min": {
+   "I1": 90
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 3,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 5,
+    "aktivitet": "Ski skøyting",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 90
+    },
+    "distanse_km": null,
+    "minutter": 90
+   }
+  ]
+ },
+ {
+  "id": "c5bc0557-17f7-f111-b19f-002248dcd425",
+  "dato": "2026-12-10",
+  "rekkefolge": 0,
+  "navn": "9-8-7-6-5-4-3-2-1",
+  "beskrivelse": "45 min terskel",
+  "kommentar": "Samme hardøkt som forrige uke på ellipsen. Føltes seigt første par dragene men blir jo motiverende på slutten når det plutselig går unna. Puls: 160/173.",
+  "kommentarer_andre": [],
+  "varighet_min": 86,
+  "hoyeste_sone": "I3",
+  "hoyeste_sone_registrert": "I3",
+  "sone_min": {
+   "I1": 32,
+   "I2": 9,
+   "I3": 45
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 7,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 22
+    },
+    "distanse_km": null,
+    "minutter": 22
+   },
+   {
+    "posisjon": 1,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I2": 9,
+     "I3": 45
+    },
+    "distanse_km": null,
+    "minutter": 54
+   },
+   {
+    "posisjon": 2,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 10
+    },
+    "distanse_km": null,
+    "minutter": 10
+   }
+  ]
+ },
+ {
+  "id": "2264f46e-17f7-f111-b19f-002248dcd425",
+  "dato": "2026-12-10",
+  "rekkefolge": 1,
+  "navn": "Spinn",
+  "beskrivelse": null,
+  "kommentar": "Rolig spinning på Zwift. Lett og fint.",
+  "kommentarer_andre": [],
+  "varighet_min": 60,
+  "hoyeste_sone": "I1",
+  "hoyeste_sone_registrert": "I1",
+  "sone_min": {
+   "I1": 60
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 3,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 7,
+    "aktivitet": "Sykling",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 60
+    },
+    "distanse_km": null,
+    "minutter": 60
+   }
+  ]
+ },
+ {
+  "id": "baeb419f-17f7-f111-b19f-002248dcd425",
+  "dato": "2026-12-11",
+  "rekkefolge": 0,
+  "navn": "Langtur skate",
+  "beskrivelse": null,
+  "kommentar": "Rolig langtur på Lugnet. Tregt og ikke spesielt inspirerende men en del selskap av Hanna i alle fall. Mindre isete etter at det har kommet litt nysnø og de produserer på stadion.",
+  "kommentarer_andre": [],
+  "varighet_min": 144,
+  "hoyeste_sone": "I1",
+  "hoyeste_sone_registrert": "I1",
+  "sone_min": {
+   "I1": 144
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 4,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 5,
+    "aktivitet": "Ski skøyting",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 144
+    },
+    "distanse_km": null,
+    "minutter": 144
+   }
+  ]
+ },
+ {
+  "id": "26309dc8-17f7-f111-b19f-002248dcd425",
+  "dato": "2026-12-11",
+  "rekkefolge": 1,
+  "navn": "Spinn",
+  "beskrivelse": null,
+  "kommentar": "Rolig økt på Zwift. Passelig lett og bra.",
+  "kommentarer_andre": [],
+  "varighet_min": 90,
+  "hoyeste_sone": "I1",
+  "hoyeste_sone_registrert": "I1",
+  "sone_min": {
+   "I1": 90
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 3,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 7,
+    "aktivitet": "Sykling",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 90
+    },
+    "distanse_km": null,
+    "minutter": 90
+   }
+  ]
+ },
+ {
+  "id": "42fe99ee-17f7-f111-b19f-002248dcd425",
+  "dato": "2026-12-12",
+  "rekkefolge": 0,
+  "navn": "Motbakke gang + ellipse",
+  "beskrivelse": null,
+  "kommentar": "Rolige to timer på Acitc. Først en time motbakke gang på 20%, 4,5 km/h. Deretter en time på ellipsen. Selskap av Rudolfs på ellipsen!",
+  "kommentarer_andre": [],
+  "varighet_min": 120,
+  "hoyeste_sone": "I1",
+  "hoyeste_sone_registrert": "I1",
+  "sone_min": {
+   "I1": 120
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 4,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 60
+    },
+    "distanse_km": null,
+    "minutter": 60
+   },
+   {
+    "posisjon": 1,
+    "aktivitet_id": 8,
+    "aktivitet": "Annet",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 60
+    },
+    "distanse_km": null,
+    "minutter": 60
+   }
+  ]
+ },
+ {
+  "id": "4d74da2a-18f7-f111-b19f-002248dcd425",
+  "dato": "2026-12-12",
+  "rekkefolge": 1,
+  "navn": "Ski",
+  "beskrivelse": null,
+  "kommentar": "Rolig skate med en stav på Lugnet. Selskap av Rudolfs for det meste nå også så bra det.",
+  "kommentarer_andre": [],
+  "varighet_min": 60,
+  "hoyeste_sone": "I1",
+  "hoyeste_sone_registrert": "I1",
+  "sone_min": {
+   "I1": 60
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 3,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 5,
+    "aktivitet": "Ski skøyting",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 60
+    },
+    "distanse_km": null,
+    "minutter": 60
+   }
+  ]
+ },
+ {
+  "id": "66f53fad-18f7-f111-b19f-002248dcd425",
+  "dato": "2026-12-13",
+  "rekkefolge": 0,
+  "navn": "6 x 10 min spinn",
+  "beskrivelse": "60 min terskel",
+  "kommentar": "Samme avslutning på uka som de to foregående. 260, 265, og så 270 watt fra drag 3 og ut. Bra trøkk og følte meg fin på slutten selv om det føltes småseigt første to kanskje. Puls: 160/172.",
+  "kommentarer_andre": [],
+  "varighet_min": 102,
+  "hoyeste_sone": "I3",
+  "hoyeste_sone_registrert": "I3",
+  "sone_min": {
+   "I1": 30,
+   "I2": 12,
+   "I3": 60
+  },
+  "distanse_km": 0.0,
+  "loping_min": 0,
+  "otek_min": 0,
+  "styrke_min": 0,
+  "opplevd_belastning": 7,
+  "dagsform": 6,
+  "blokker": [
+   {
+    "posisjon": 0,
+    "aktivitet_id": 7,
+    "aktivitet": "Sykling",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 20
+    },
+    "distanse_km": null,
+    "minutter": 20
+   },
+   {
+    "posisjon": 1,
+    "aktivitet_id": 7,
+    "aktivitet": "Sykling",
+    "kategori": "bevegelse",
+    "soner": {
+     "I2": 12,
+     "I3": 60
+    },
+    "distanse_km": null,
+    "minutter": 72
+   },
+   {
+    "posisjon": 2,
+    "aktivitet_id": 7,
+    "aktivitet": "Sykling",
+    "kategori": "bevegelse",
+    "soner": {
+     "I1": 10
+    },
+    "distanse_km": null,
+    "minutter": 10
+   }
+  ]
  }
 ]
